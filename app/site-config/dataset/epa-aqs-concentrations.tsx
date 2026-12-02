@@ -28,7 +28,6 @@ export const EPA_AQS_CONCENTRATIONS: DatasetContent = {
         values: [
           "Criteria pollutant monitoring",
           "Wildfire smoke",
-          "Industrial emissions",
           "On-road emissions",
           "Agricultural emissions",
           "High ozone",
