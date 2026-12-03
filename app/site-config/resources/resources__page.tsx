@@ -33,30 +33,6 @@ export const RESOURCES_PAGE_BODY: ResourcesPageBody = {
             duration: "30 MIN",
             level: "beginner",
           },
-          {
-            title: "Visualizing near-real-time air quality information",
-            description:
-              "Use the near-real-time air quality information available via AIR4US to assess the current air quality situation in your area. NOTE: THIS IS A PLACEHOLDER FOR A POTENTIAL TUTORIAL TO BE CREATED LATER",
-            href: "#",
-            duration: "10 MIN",
-            level: "beginner",
-          },
-          {
-            title: "Forecasting high-ozone events",
-            description:
-              "Use Ozone and other related data available in AIR4US to predict high-ozone events in your area. NOTE: THIS IS A PLACEHOLDER FOR A POTENTIAL TUTORIAL TO BE CREATED LATER",
-            href: "#",
-            duration: "15 MIN",
-            level: "intermediate",
-          },
-          {
-            title: "Long-term air quality trend analysis",
-            description:
-              "Use AIR4US to assess long-term trends in air quality using a combination of monitor data, satellite information, and retrospective model simulations. NOTE: THIS IS A PLACEHOLDER FOR A POTENTIAL TUTORIAL TO BE CREATED LATER",
-            href: "#",
-            duration: "30 MIN",
-            level: "advanced",
-          },
         ],
       }),
     },
