@@ -34,7 +34,7 @@ export const ABOUT_PAGE_BODY: AboutPageBody = {
       heading: "Our Partners",
       headingLevel: "h2",
       paragraphs: [
-        "AIR4US is a cross-agency effort working to create an impactful air-quality information system for data-driven decision making. Our primary collaborators and partners include federal scientific authorities such as NASA, the Environmental Protection Agency (EPA), and the National Oceanic and Atmospheric Administration (NOAA). Each contributor brings a unique air-quality data portfolio and expertise, which when combined, provide a comprehensive picture of past, current, and future air quality.",
+        "AIR4US is a cross-agency effort working to create an impactful air-quality information system to support data-driven decision making. Our primary collaborators and partners include federal scientific authorities such as NASA, the Environmental Protection Agency (EPA), and the National Oceanic and Atmospheric Administration (NOAA). Each contributor brings a unique air-quality data portfolio and expertise, which when combined, provide a comprehensive picture of past, current, and future air quality.",
       ],
     },
 
