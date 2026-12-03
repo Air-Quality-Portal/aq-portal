@@ -28,9 +28,9 @@ export const RESOURCES_PAGE_BODY: ResourcesPageBody = {
           {
             title: "Getting Started with AIR4US",
             description:
-              "An introductory video explaining the AIR4US Visualization Tool's user interface and basic functions. NOTE: THIS IS A PLACEHOLDER FOR A POTENTIAL TUTORIAL TO BE CREATED LATER",
-            href: "#",
-            duration: "10 MIN",
+              "An introductory video guide to the AIR4US user interface and basic functions.",
+            href: "https://d214pa5uibriie.cloudfront.net/AIR4US+Getting+Stated+Guide+Recorded+2026-11-24.mp4",
+            duration: "30 MIN",
             level: "beginner",
           },
           {
