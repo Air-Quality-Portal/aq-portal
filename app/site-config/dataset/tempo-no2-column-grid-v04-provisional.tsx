@@ -70,7 +70,7 @@ export const TEMPO_NO2_COLUMN_GRID_V04_PROVISIONAL: DatasetContent = {
       versionHistory: {
         label: "Version History",
         value:
-          "V04 provisional data was added to AIR4US in September 2026 with two QA filtering options applied (standard quality and fire applications quality).",
+          "V04 provisional data was added to AIR4US in September 2026 with two QA filtering options applied (standard filtering and fire applications filtering).",
       },
     },
   },
@@ -87,7 +87,7 @@ export const TEMPO_NO2_COLUMN_GRID_V04_PROVISIONAL: DatasetContent = {
     {
       type: "note",
       label: "Recommended use",
-      text: 'The "Standard Quality" dataset is best suited for air-quality forecasting, pollutant monitoring, and satellite-based estimations of surface-level pollutant concentrations. For use under wildfire conditions, the "Fire Applications Quality" dataset is recommended.',
+      text: 'The "Standard Filtering" dataset is best suited for air-quality forecasting, pollutant monitoring, and satellite-based estimations of surface-level pollutant concentrations. For use under wildfire conditions, the "Fire Applications Filtering" dataset is recommended.',
     },
   ],
   linkSections: [
@@ -117,7 +117,7 @@ export const TEMPO_NO2_COLUMN_GRID_V04_PROVISIONAL: DatasetContent = {
       headingLevel: "h3",
       links: [
         {
-          label: "TEMPO NO2 Level 3 (PROVISIONAL) V04 Data Access",
+          label: "TEMPO NO2 Level 3 (PROVISIONAL) Data Access",
           href: "https://doi.org/10.5067/IS-40e/TEMPO/NO2_L3.004",
           isExternal: true,
         },
