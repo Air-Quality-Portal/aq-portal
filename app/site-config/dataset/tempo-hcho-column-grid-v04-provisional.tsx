@@ -72,7 +72,7 @@ export const TEMPO_HCHO_COLUMN_GRID_V04_PROVISIONAL: DatasetContent = {
       versionHistory: {
         label: "Version History",
         value:
-          "V04 Provisional data was added to AIR4US in September 2026 with two QA filtering options applied (standard quality and fire applications quality).",
+          "V04 Provisional data was added to AIR4US in September 2026 with two QA filtering options applied (standard filtering and fire applications filtering).",
       },
     },
   },
@@ -89,7 +89,7 @@ export const TEMPO_HCHO_COLUMN_GRID_V04_PROVISIONAL: DatasetContent = {
     {
       type: "note",
       label: "Recommended use",
-      text: 'The "Standard Quality" dataset is best suited for air-quality forecasting, pollutant monitoring, and satellite-based estimations of surface-level pollutant concentrations. For use under wildfire conditions, the "Fire Applications Quality" dataset is recommended.',
+      text: 'The "Standard Filtering" dataset is best suited for air-quality forecasting, pollutant monitoring, and satellite-based estimations of surface-level pollutant concentrations. For use under wildfire conditions, the "Fire Applications Filtering" dataset is recommended.',
     },
   ],
   linkSections: [
