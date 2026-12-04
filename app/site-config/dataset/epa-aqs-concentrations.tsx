@@ -84,13 +84,14 @@ export const EPA_AQS_CONCENTRATIONS: DatasetContent = {
           The Air Quality System (AQS) contains ambient air sample data collected by the EPA, state,
           local, and tribal air pollution control agencies from thousands of monitors across the
           United States. This dataset in AIR4US includes hourly averages from 2000 to the present
-          for the criteria pollutants: ozone (O3), carbon monoxide (CO), sulfur dioxide (SO2),
-          nitrogen dioxide (NO2), and particulate matter (PM2.5 and PM10). Concentration
-          measurements for O3 and CO are reported in parts per million (ppm), and for NO2 and SO2 in
-          parts per billion (ppb). PM2.5 and PM10 concentration measurements are in micrograms per
-          cubic meter (µg/m³). Real-time air-quality data are not available from AQS. It can take
-          six months or more from the time data are collected until they are validated and added to
-          the AQS. Near real-time air-quality monitor data are available via{" "}
+          for the criteria pollutants: ozone (O<sub>3</sub>), carbon monoxide (CO), sulfur dioxide
+          (SO<sub>2</sub>), nitrogen dioxide (NO<sub>2</sub>), and particulate matter (PM
+          <sub>2.5</sub> and PM<sub>10</sub>). Concentration measurements for O<sub>3</sub> and CO
+          are reported in parts per million (ppm), and for NO<sub>2</sub> and SO<sub>2</sub> in
+          parts per billion (ppb). PM<sub>2.5</sub> and PM<sub>10</sub> concentration measurements
+          are in micrograms per cubic meter (µg/m³). Real-time air-quality data are not available
+          from AQS. It can take six months or more from the time data are collected until they are
+          validated and added to the AQS. Near real-time air-quality monitor data are available via{" "}
           <a href="https://www.airnow.gov" target="_blank" rel="noopener noreferrer">
             AirNow
           </a>
