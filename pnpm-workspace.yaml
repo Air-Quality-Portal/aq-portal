@@ -1,1 +1,4 @@
 minimumReleaseAge: 14400 # in minutes, equals 10 days
+
+overrides:
+  postcss@<8.5.10: ">=8.5.10"
