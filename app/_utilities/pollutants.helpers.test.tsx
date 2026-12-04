@@ -1,4 +1,4 @@
-import { isValidElement } from "react";
+import { isValidElement, type ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import { subscriptPollutantSymbols, subscriptPollutantSymbolsIn } from "./pollutants.helpers";
@@ -105,17 +105,30 @@ describe("layout safety", () => {
 
 describe("subscriptPollutantSymbolsIn", () => {
   /*
-   * Several content fields are typed `ReactNode` so an author can reach for JSX.
-   * Only the plain-string case can be formatted; anything already built as nodes
-   * passes through so its markup survives.
+   * Several content fields are typed `ReactNode` so an author can reach for JSX,
+   * typically to add a link. Text directly inside a fragment is formatted; other
+   * elements survive as authored.
    */
+  const markupIn = (content: ReactNode) =>
+    renderToStaticMarkup(subscriptPollutantSymbolsIn(content));
+
   it("formats a plain string child", () => {
-    expect(renderToStaticMarkup(subscriptPollutantSymbolsIn("Surface NO2"))).toBe(
-      "<span>Surface NO<sub>2</sub></span>",
+    expect(markupIn("Surface NO2")).toBe("<span>Surface NO<sub>2</sub></span>");
+  });
+
+  it("formats text inside a fragment alongside a link", () => {
+    expect(
+      markupIn(
+        <>
+          Ozone (O3) data are available via <a href="https://www.airnow.gov">AirNow</a>.
+        </>,
+      ),
+    ).toBe(
+      '<span>Ozone (O<sub>3</sub>) data are available via </span><a href="https://www.airnow.gov">AirNow</a>.',
     );
   });
 
-  it("passes an authored node through untouched", () => {
+  it("passes elements other than fragments through untouched", () => {
     const authored = <em>Surface NO2</em>;
     expect(subscriptPollutantSymbolsIn(authored)).toBe(authored);
   });
