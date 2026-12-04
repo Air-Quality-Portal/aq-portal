@@ -28,34 +28,10 @@ export const RESOURCES_PAGE_BODY: ResourcesPageBody = {
           {
             title: "Getting Started with AIR4US",
             description:
-              "An introductory video explaining the AIR4US Visualization Tool's user interface and basic functions. NOTE: THIS IS A PLACEHOLDER FOR A POTENTIAL TUTORIAL TO BE CREATED LATER",
-            href: "#",
-            duration: "10 MIN",
-            level: "beginner",
-          },
-          {
-            title: "Visualizing near-real-time air quality information",
-            description:
-              "Use the near-real-time air quality information available via AIR4US to assess the current air quality situation in your area. NOTE: THIS IS A PLACEHOLDER FOR A POTENTIAL TUTORIAL TO BE CREATED LATER",
-            href: "#",
-            duration: "10 MIN",
-            level: "beginner",
-          },
-          {
-            title: "Forecasting high-ozone events",
-            description:
-              "Use Ozone and other related data available in AIR4US to predict high-ozone events in your area. NOTE: THIS IS A PLACEHOLDER FOR A POTENTIAL TUTORIAL TO BE CREATED LATER",
-            href: "#",
-            duration: "15 MIN",
-            level: "intermediate",
-          },
-          {
-            title: "Long-term air quality trend analysis",
-            description:
-              "Use AIR4US to assess long-term trends in air quality using a combination of monitor data, satellite information, and retrospective model simulations. NOTE: THIS IS A PLACEHOLDER FOR A POTENTIAL TUTORIAL TO BE CREATED LATER",
-            href: "#",
+              "An introductory video guide to the AIR4US user interface and basic functions.",
+            href: "https://d214pa5uibriie.cloudfront.net/AIR4US+Getting+Stated+Guide+Recorded+2026-11-24.mp4",
             duration: "30 MIN",
-            level: "advanced",
+            level: "beginner",
           },
         ],
       }),
