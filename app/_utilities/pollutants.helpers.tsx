@@ -1,4 +1,11 @@
-import { Fragment, type ReactElement, type ReactNode } from "react";
+import {
+  Children,
+  cloneElement,
+  Fragment,
+  isValidElement,
+  type ReactElement,
+  type ReactNode,
+} from "react";
 
 /**
  * Pollutant symbols written in plain ASCII, the form stored in site config so
@@ -73,9 +80,18 @@ export function subscriptPollutantSymbols(source: string): string | ReactElement
 
 /**
  * Subscripts the symbols in content typed as `ReactNode`, where an author may
- * supply either a plain string or JSX. Only a string can be scanned; anything
- * already built as nodes passes through with its markup intact.
+ * supply either a plain string or JSX. A fragment is opened so the text written
+ * directly inside it is formatted, as in a paragraph that wraps prose around a
+ * link. Any other element, the link included, passes through as authored.
  */
 export function subscriptPollutantSymbolsIn(content: ReactNode): ReactNode {
-  return typeof content === "string" ? subscriptPollutantSymbols(content) : content;
+  if (typeof content === "string") return subscriptPollutantSymbols(content);
+  if (isValidElement<{ children?: ReactNode }>(content) && content.type === Fragment) {
+    return cloneElement(
+      content,
+      undefined,
+      Children.map(content.props.children, subscriptPollutantSymbolsIn),
+    );
+  }
+  return content;
 }
