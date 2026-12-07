@@ -1,0 +1,45 @@
+# Cuts a release from develop, run by hand from the Actions tab.
+# semantic-release reads conventional commits since the last tag, picks the
+# next version, pushes the tag and publishes notes as a GitHub Release.
+# Leave "dry run" checked to preview; uncheck it to release.
+# To ship, fast-forward production to the new tag:
+#   git push origin "vX.Y.Z^{commit}:refs/heads/production"
+# Uses only GITHUB_TOKEN, so nothing depends on org settings or secrets.
+# See docs/decisions/0002-use-semantic-release.md.
+
+name: release
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview the next release without publishing
+        type: boolean
+        default: true
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  NODE: 22
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v6.1.1
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: ${{ env.NODE }}
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec semantic-release ${{ inputs.dry_run && '--dry-run' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
