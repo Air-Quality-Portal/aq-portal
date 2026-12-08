@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted
+Proposed
 
 ## Context
 
@@ -43,12 +43,12 @@ We will cut releases from `develop` with semantic-release, publishing release no
 
 Releases are deliberate: nothing is released until someone runs the workflow, and nothing ships until someone moves `production`. There is no extra step per PR. Nothing needs reconfiguring if the repo is transferred.
 
-Branch names match environments: `develop` is dev and `production` is production. `production` always points at a release tag, so what is on `production` is exactly what was tagged. It never receives PRs or merge commits; moving it is a manual push by someone its ruleset allows.
+Branch names match environments: `develop` is dev and `production` is production. The `production` branch always points to a commit identified by a semantic-release tag; it never receives PRs or merge commits; moving it is a manual push by someone its ruleset allows. This makes the intended production version directly discoverable and ensures production deployments use an explicitly versioned release. _Note: A release does not guarantee a successful deployment. Deployments can continue to be tracked via AWS Amplify's deployment history._
 
-`main` is left behind at the Dec 7 release and should be retired, or kept read-only, so nobody mistakes it for production.
+`main` is left behind at the Dec 7 release and should be archived, or kept read-only, so nobody mistakes it for production.
 
 The changelog is the repo's GitHub Releases page; there is no committed `CHANGELOG.md`, because committing one back would need a bot that can bypass the branch rulesets. `package.json` `version` is not updated, so git tags are the version of record.
 
 Every PR title must be a conventional commit before it can merge. Release notes are only as clear as those titles.
 
-If the org later allows Actions to create PRs, or the rulesets allow a release bot to bypass them, revisit this to add a committed `CHANGELOG.md`.
+If the org later allows Actions to create PRs, or the rulesets allow a release bot to bypass them, we revisit this strategy and consider adding a dedicated `CHANGELOG.md`.
