@@ -24,9 +24,6 @@ concurrency:
 permissions:
   contents: write
 
-env:
-  NODE: 22
-
 jobs:
   release:
     runs-on: ubuntu-latest
@@ -37,7 +34,7 @@ jobs:
       - uses: pnpm/action-setup@v6.1.1
       - uses: actions/setup-node@v7.1.0
         with:
-          node-version: ${{ env.NODE }}
+          node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec semantic-release ${{ inputs.dry_run && '--dry-run' || '' }}
