@@ -8,6 +8,8 @@ name: PR Title
 
 on:
   pull_request:
+    branches:
+      - develop
     types:
       - opened
       - edited
