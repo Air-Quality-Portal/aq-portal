@@ -1,0 +1,1175 @@
+WEBVTT
+
+00:00:03.799 --> 00:00:08.000
+Welcome to this Getting
+Started video for the AIR4US Portal.
+
+00:00:08.200 --> 00:00:13.000
+AIR4US is the Air-quality Information
+Resource for the United States.
+
+00:00:13.250 --> 00:00:16.952
+This is a multi-agency
+initiative to integrate air quality
+
+00:00:16.976 --> 00:00:21.012
+information from diverse sources
+into one platform and website.
+
+00:00:21.250 --> 00:00:23.648
+In this video, I'm going
+to talk through some of the
+
+00:00:23.687 --> 00:00:26.933
+key features and capabilities
+of the AIR4US Portal,
+
+00:00:27.013 --> 00:00:29.496
+which is the website
+you can see here, as
+
+00:00:29.520 --> 00:00:32.879
+well as the AIR4US
+online visualization tool.
+
+00:00:33.249 --> 00:00:38.000
+Before I get started, I want to emphasize
+that AIR4US is still under development.
+
+00:00:38.050 --> 00:00:42.000
+What you're seeing here represents a
+prototype or a beta version of the system.
+
+00:00:42.749 --> 00:00:45.782
+New functionalities and data
+sets are being added, and we
+
+00:00:45.806 --> 00:00:49.012
+look forward to feedback from
+system users such as yourself,
+
+00:00:49.449 --> 00:00:54.000
+which will help us prioritize
+AIR4US development going forward.
+
+00:00:54.349 --> 00:01:00.000
+To start with, this is the main
+AIR4US webpage, earth.gov/air4us.
+
+00:01:00.749 --> 00:01:04.478
+Here, you can see a brief overview
+of what's available, the online
+
+00:01:04.502 --> 00:01:07.887
+visualization tool, which
+I'll talk about a little bit later,
+
+00:01:08.049 --> 00:01:12.695
+and some examples of the air
+quality data and tools catalog.
+
+00:01:14.099 --> 00:01:18.844
+The links at the top of the page
+allow us to look at these in more detail.
+
+00:01:19.299 --> 00:01:21.805
+Let's go to the About Us page first.
+
+00:01:22.599 --> 00:01:29.000
+This provides some background information
+on AIR4US, the agency partners involved,
+
+00:01:29.149 --> 00:01:34.000
+an area for collecting feedback and
+contact information about the website.
+
+00:01:34.399 --> 00:01:38.272
+I want to emphasize that if you're
+not already involved in the AIR4US
+
+00:01:38.296 --> 00:01:42.007
+stakeholder engagement group,
+you can click the link here to join.
+
+00:01:42.008 --> 00:01:46.000
+This is the best way to keep up
+to date with AIR4US developments.
+
+00:01:46.476 --> 00:01:50.834
+And also, if you are encountering any
+errors or want to make any comments
+
+00:01:50.874 --> 00:01:54.614
+about future data sets or resources
+you want to see within AIR4US,
+
+00:01:54.880 --> 00:02:01.609
+we'll be adding a feedback form here,
+which you can use to provide this feedback.
+
+00:02:03.099 --> 00:02:06.000
+Next, let's go to the Resources page.
+
+00:02:06.699 --> 00:02:12.000
+This provides both internal and
+external resources from agency partners.
+
+00:02:12.330 --> 00:02:17.252
+It starts with AIR4US visualization
+tool tutorials, including this Getting
+
+00:02:17.299 --> 00:02:21.059
+Started Guide, which will be posted
+here when I'm done recording it.
+
+00:02:22.008 --> 00:02:26.703
+This is followed by links to partner
+agency tool tutorials, for example,
+
+00:02:26.743 --> 00:02:32.427
+demonstrations of the EPA's RSIG
+tool and the NASA Worldview tool.
+
+00:02:33.648 --> 00:02:37.918
+This section has links to
+upcoming and past workshops
+
+00:02:38.013 --> 00:02:41.347
+and webinars relevant
+for the AIR4US audience.
+
+00:02:41.952 --> 00:02:47.209
+And this section has links to partner
+resources web pages such as the NASA Applied
+
+00:02:47.233 --> 00:02:51.278
+Remote Sensing Training Program and Health
+and Air Quality Applied Science Team pages,
+
+00:02:51.784 --> 00:02:54.778
+the EPA's Air Knowledge
+page, and the NOAA STAR
+
+00:02:54.857 --> 00:02:57.801
+Atmospheric Composition
+Product Training page.
+
+00:02:58.150 --> 00:03:01.513
+Again, this page is still under
+development. You'll see a lot
+
+00:03:01.537 --> 00:03:04.934
+of placeholders here for
+material that is yet to be created.
+
+00:03:05.320 --> 00:03:08.458
+And so, as you're going through
+this, if you have any suggestions on the
+
+00:03:08.506 --> 00:03:12.809
+types of resources you'd like to
+see on this page, please let us know.
+
+00:03:14.850 --> 00:03:19.000
+Next, we'll move on to the Tools catalog.
+
+00:03:19.250 --> 00:03:22.579
+At the top here, you can
+see, again, a link to the
+
+00:03:22.603 --> 00:03:26.012
+AIR4US visualization
+tool, which I'll get to later.
+
+00:03:26.525 --> 00:03:31.359
+And below that is a gallery of
+tools available from partner agencies.
+
+00:03:31.805 --> 00:03:37.235
+Each tool is described with a brief
+tool card, which notes the agency
+
+00:03:37.321 --> 00:03:41.309
+providing the tool, the name of
+the tool with a link to the tool website,
+
+00:03:41.555 --> 00:03:45.570
+the type of tool, for example,
+a analysis model, an online data
+
+00:03:45.648 --> 00:03:50.442
+visualization tool or a database
+tool, a brief description of the tool,
+
+00:03:51.008 --> 00:03:56.891
+and a set of standardized tags describing what
+the tool is about. For example, the AirData
+
+00:03:56.915 --> 00:04:01.981
+tool allows access to regulatory monitoring
+information for criteria air pollutants,
+
+00:04:02.325 --> 00:04:08.000
+and its time scale is mainly retrospective,
+with data being older than 15 days.
+
+00:04:08.600 --> 00:04:13.537
+Again, if there are tools that you use
+from the agency partners, which you
+
+00:04:13.639 --> 00:04:18.996
+don't see listed in this Tools catalog,
+please give us that feedback as well.
+
+00:04:19.950 --> 00:04:23.000
+Next, we'll move on to the Data catalog.
+
+00:04:24.050 --> 00:04:27.446
+Currently, this provides
+a list of all the datasets
+
+00:04:27.470 --> 00:04:31.012
+which are available in the
+AIR4US visualization tool.
+
+00:04:31.289 --> 00:04:40.068
+Currently, there are five datasets representing key types of data,
+including surface air quality monitoring data, forecasting model data,
+
+00:04:40.193 --> 00:04:47.962
+and satellite derived data products, and this will be expanded as the
+visualization tools capabilities and datasets are developed further.
+
+00:04:48.850 --> 00:04:54.179
+Each data set is described again
+with a brief card describing the data set
+
+00:04:54.250 --> 00:04:58.840
+and including some standardized tags
+about the key use cases for the data set.
+
+00:04:59.400 --> 00:05:02.817
+And if you click on the
+name of the data set, it will
+
+00:05:02.841 --> 00:05:06.012
+bring up a more detailed
+page about the data set.
+
+00:05:06.180 --> 00:05:12.262
+This includes an extended description, key
+information about the data set, especially the spatial
+
+00:05:12.340 --> 00:05:18.778
+coverage and temporal coverage, temporal and
+spatial resolution, and the latency of the data set.
+
+00:05:19.820 --> 00:05:28.323
+This box here describes the recommended use case for the data set,
+and below that there are links to more information about the data
+
+00:05:28.347 --> 00:05:36.915
+set, including how to download the data and any tools or tutorials
+related to the use of the data set for air quality applications.
+
+00:05:38.668 --> 00:05:42.494
+Also, there's a link here to the
+data visualization tool. So we'll click
+
+00:05:42.518 --> 00:05:47.168
+that to get started with our look
+at the AIR4US data visualization tool.
+
+00:05:50.061 --> 00:05:54.764
+So this is the AIR4US data visualization
+tool. It's a key component of the AIR4US
+
+00:05:54.842 --> 00:05:59.825
+portal which allows comparison and visualization
+of the different air quality datasets.
+
+00:06:00.867 --> 00:06:06.446
+To start with, at the upper right hand side,
+we have some standard navigation controls.
+
+00:06:06.908 --> 00:06:12.067
+There's a search button here, which you
+can use to search for locations by name.
+
+00:06:13.813 --> 00:06:20.836
+This button allows changing the style
+of the base map used in the tool between
+
+00:06:21.039 --> 00:06:26.871
+a few different options, and also
+toggling on and off place name labels.
+
+00:06:27.580 --> 00:06:32.995
+There is a measurement tool, you click once, and
+again you can measure the distance between two
+
+00:06:33.183 --> 00:06:40.994
+points, clicking again creates a new measurement,
+clicking the tool turns the measurement off.
+
+00:06:42.050 --> 00:06:46.000
+These buttons allow zooming out or in.
+
+00:06:46.125 --> 00:06:51.000
+I can also use my mouse wheel
+to scroll to zoom out and in.
+
+00:06:51.350 --> 00:06:56.430
+Panning is handled by clicking
+and dragging on the screen.
+
+00:06:56.681 --> 00:07:04.016
+Or by the mouse keys using the
+mouse arrow keys to move the view now.
+
+00:07:04.292 --> 00:07:09.801
+And finally there's a button here which allows
+for sharing your current view, either via a link
+
+00:07:09.888 --> 00:07:14.825
+or exporting the view as an image or document
+file, and I'll show an example of that later.
+
+00:07:17.461 --> 00:07:23.009
+At the left hand side of the screen, we have
+the layer selection menu. This includes the
+
+00:07:23.079 --> 00:07:28.605
+list of all the datasets currently available
+for visualization within the AIR4US tool.
+
+00:07:29.336 --> 00:07:35.444
+You can see the individual layers, for example the
+layers corresponding to pollutants are organized
+
+00:07:35.507 --> 00:07:42.130
+under layer categories in this case the AQS air
+quality monitor data for all the different pollutants.
+
+00:07:42.419 --> 00:07:49.219
+Similarly, for the NAQFC air quality
+forecast products for ozone and PM2.5.
+
+00:07:49.727 --> 00:07:52.960
+NOAA HMS for fire detection
+and smoke plumes, and
+
+00:07:53.085 --> 00:07:57.614
+the TEMPO satellite data
+for NO2 and formaldehyde.
+
+00:08:00.289 --> 00:08:05.066
+These tabs on the side of the
+screen here allow you to search
+
+00:08:05.105 --> 00:08:10.012
+for layers you want to display
+using different filtering options.
+
+00:08:10.078 --> 00:08:16.856
+The first option is to filter by pollutant. So if I look
+at the menu here, I see the option to filter the datasets
+
+00:08:16.927 --> 00:08:23.870
+according to the pollutant being represented, including
+some other more general categories like smoke here.
+
+00:08:24.102 --> 00:08:30.666
+So if I click on PM2.5 for example, and collapse the menu,
+you'll see that the list of available datasets has been
+
+00:08:30.690 --> 00:08:38.879
+restricted to just the datasets representing PM2.5, either
+from the air quality monitors, or from the forecasting model.
+
+00:08:39.326 --> 00:08:43.313
+And I can click this
+button to clear filters.
+
+00:08:43.494 --> 00:08:52.291
+The next tab on the left is the topic tab. And this allows
+filtering, again, with the same set of available data,
+
+00:08:52.636 --> 00:09:01.124
+but now filtering by topics, and these are thematically
+related categories of datasets, which have a common theme.
+
+00:09:01.148 --> 00:09:09.261
+So for example, if I click on the high ozone theme, collapse the
+menu, you'll see that has restricted the list, not only to the
+
+00:09:09.285 --> 00:09:17.144
+ozone data itself, but also to datasets that are relevant for
+anticipating high ozone concentrations, especially, for example, the
+
+00:09:17.199 --> 00:09:20.653
+TEMPO satellite data related
+to NO2 and formaldehyde,
+
+00:09:20.677 --> 00:09:24.012
+which are important
+indicators of ozone precursors.
+
+00:09:24.499 --> 00:09:26.000
+I'll clear that list.
+
+00:09:26.449 --> 00:09:30.289
+The last filtering option on
+the left here is the latency tab.
+
+00:09:30.455 --> 00:09:38.627
+And this allows, again, the same datasets are available, but now
+we can filter them according to the latency, or the availability of
+
+00:09:38.651 --> 00:09:47.186
+the data set. This ranges from forecast representing future
+conditions to longer latencies and then retrospective data being older
+
+00:09:47.210 --> 00:09:48.234
+than 15 days.
+
+00:09:48.452 --> 00:09:53.168
+So if I click on forecast for example,
+collapse the list, you'll see the
+
+00:09:53.192 --> 00:09:56.380
+available options are restricted
+to just the data that are available.
+
+00:09:56.412 --> 00:09:59.743
+as forecasts of the near future.
+
+00:09:59.860 --> 00:10:03.711
+I will clear that filter again.
+
+00:10:03.766 --> 00:10:07.893
+And you'll also see here for all
+these options, there's a button to
+
+00:10:07.963 --> 00:10:13.121
+add a layer from URL. If I click on
+that, it brings up this menu here.
+
+00:10:13.422 --> 00:10:17.697
+There's instructions here, but
+basically this allows to add a
+
+00:10:17.721 --> 00:10:23.770
+layer from external URL representing
+the WMS, WMTS or GeoJSON file.
+
+00:10:24.090 --> 00:10:27.923
+I've copied a link to a
+GeoJSON file from US
+
+00:10:27.947 --> 00:10:35.872
+EPA, representing PM
+2.5 non-attainment areas.
+
+00:10:36.029 --> 00:10:42.693
+If I put that link here, I have to
+collapse this menu on the bottom
+
+00:10:42.725 --> 00:10:47.270
+with this button here, which allows
+me to see the add layer button.
+
+00:10:47.829 --> 00:10:54.719
+If I press that, you can see on the
+map now that shapes representing PM
+
+00:10:54.743 --> 00:10:58.192
+2.5 non-attainment layers from this
+particular data set have been added.
+
+00:10:58.665 --> 00:11:01.516
+I'll close this menu.
+
+00:11:01.648 --> 00:11:05.246
+If I scroll down the list of
+available layers, you'll see at the very
+
+00:11:05.270 --> 00:11:10.293
+bottom, this is the layer I just added
+in the PM 2.5 non-attainment areas.
+
+00:11:10.421 --> 00:11:13.878
+You'll see the checkbox indicating
+that the layer is being displayed.
+
+00:11:13.988 --> 00:11:18.583
+I can click that to turn the layer
+off, click it again to turn the layer on.
+
+00:11:19.215 --> 00:11:24.957
+Because I imported this data set, there are limits on
+the available options for this data set. The only option
+
+00:11:24.996 --> 00:11:32.871
+is basically to click this button, which allows you to
+adjust the opacity of the layer with this slider here.
+
+00:11:33.272 --> 00:11:40.865
+For any layer on this list, I can click on these
+dots on the left-hand side of the layer and drag to
+
+00:11:40.944 --> 00:11:48.275
+change the order of the layers. I'm going to bring
+this layer all the way to the top just for reference.
+
+00:11:49.234 --> 00:11:52.206
+Now let's look at some
+other layers. Let's add in the
+
+00:11:52.230 --> 00:11:57.535
+PM 2.5 concentration layer
+from the AQS monitor menu.
+
+00:11:57.687 --> 00:12:03.947
+I'll click that button. When I click that button
+to activate the layer, I see this color bar
+
+00:12:03.971 --> 00:12:09.528
+has popped up showing the concentration units
+and the values indicated by different colors.
+
+00:12:09.763 --> 00:12:15.254
+Right now you can see that no data are being
+displayed and I'm getting a warning here that no data
+
+00:12:15.285 --> 00:12:21.387
+are available. That's because I'm looking at the
+current time and this AQS data is retrospective.
+
+00:12:21.701 --> 00:12:26.688
+So that brings me over to the time
+control menu at the bottom here.
+
+00:12:26.808 --> 00:12:32.613
+On the left-hand side of that menu, we have the
+option to select the particular date and time
+
+00:12:32.637 --> 00:12:39.328
+we're looking at. For illustrative purposes,
+I'm going to go back to August 10th of 2025.
+
+00:12:39.438 --> 00:12:43.436
+I'll leave the time alone for
+now, but if I want to change that, I
+
+00:12:43.499 --> 00:12:48.059
+could type in the time here or
+press this button to select the time.
+
+00:12:48.294 --> 00:12:51.281
+I'm going to leave that alone for now.
+
+00:12:51.321 --> 00:12:56.701
+You can see that this information
+from this layer has populated itself on
+
+00:12:56.725 --> 00:13:02.316
+our map displayed as point measurements
+using the color scale indicated here.
+
+00:13:02.607 --> 00:13:07.446
+Again, I have similar options to
+change the opacity of this layer.
+
+00:13:07.676 --> 00:13:18.037
+This "i" button gives me some more information about the layer, including
+a link to the data page for this layer in the data catalog. This button
+
+00:13:18.061 --> 00:13:25.778
+gives me a few more options. The option to zoom to the layer, which
+changes my view to reflect the current spatial coverage of the data set.
+
+00:13:25.935 --> 00:13:31.147
+There's also an option
+to compare layers,
+
+00:13:31.210 --> 00:13:34.270
+which I'll talk about
+a little more later.
+
+00:13:34.754 --> 00:13:43.566
+This is one data set that has been brought up on our screen for
+the particular time I selected here. I can also use this button
+
+00:13:43.590 --> 00:13:51.233
+to jump quickly to the current date and time, or this button to
+do a comparison, which again I'll talk about a little bit later.
+
+00:13:51.637 --> 00:13:59.294
+The next set of controls here is the time scrolling controls so
+we can use the buttons at either end to go either to the start
+
+00:13:59.474 --> 00:14:09.999
+or to the end of the data record, or these two buttons to step
+backwards or step forwards in time by the increment denoted here.
+
+00:14:10.055 --> 00:14:18.523
+So for example if I click this button you'll see I jumped back
+one hour, another hour, another hour, and the view is changing.
+
+00:14:18.859 --> 00:14:29.965
+I can also switch this to day, and jump forward for example to
+the next day, backwards to the previous day, and control that.
+
+00:14:30.458 --> 00:14:34.797
+I'll go back to hour for now,
+since this is an hourly data set.
+
+00:14:34.946 --> 00:14:42.224
+For more granular control I can bring
+up the time series control menu by
+
+00:14:42.279 --> 00:14:46.426
+clicking this button here. I had
+collapsed it earlier with the same button.
+
+00:14:46.555 --> 00:14:51.006
+And now you can see a time series
+representation of the data set that
+
+00:14:51.045 --> 00:14:54.957
+I've currently selected, the AQS
+monitor PM2.5 concentration data.
+
+00:14:55.674 --> 00:15:01.710
+You can see that the time bar extends back to 2008 that's
+the earliest available data in the visualization tool
+
+00:15:01.757 --> 00:15:09.676
+right now, and extends to lag, a few months behind the
+current time due to the latency of this particular data set.
+
+00:15:10.282 --> 00:15:15.023
+This slider allows me to zoom in and out
+on that time menu at the bottom so you
+
+00:15:15.070 --> 00:15:20.613
+can see as I'm zooming in, I'm going down
+to daily, and eventually to hourly data.
+
+00:15:21.172 --> 00:15:33.331
+Zoomed in this far, you can actually see the indentations or these
+different shapes representing the hourly increments of the data.
+
+00:15:33.355 --> 00:15:41.473
+Since this PM2.5 concentration data is available in hourly temporal
+resolution, each of these boxes represent one hour of time.
+
+00:15:42.218 --> 00:15:49.635
+If I hover over the name of the data set here, you'll
+see a similar set of controls has popped up. And what
+
+00:15:49.690 --> 00:15:57.820
+these controls allow me to do are to go backwards and
+forwards in time, using the increment of the data set itself.
+
+00:15:58.216 --> 00:16:04.497
+So, for example, if I set my increment
+to daily here, clicking backwards
+
+00:16:04.521 --> 00:16:08.122
+and forwards brings me backwards
+and forwards in time by one day.
+
+00:16:08.406 --> 00:16:13.189
+If I do the same thing under this
+particular data set, I only move backwards
+
+00:16:13.534 --> 00:16:17.825
+and forwards by one hour, since that's
+the temporal resolution of this data set.
+
+00:16:18.068 --> 00:16:22.350
+I can also jump to the beginning or
+the end of the data set. And then this
+
+00:16:22.374 --> 00:16:27.989
+button here allows me to zoom out
+to the full temporal extent of the data.
+
+00:16:28.516 --> 00:16:35.633
+And these buttons here do the same thing for all the selected
+data sets. So this button allows me to zoom out to the full
+
+00:16:35.680 --> 00:16:45.413
+temporal range. And this is a toggle option which automatically
+rescales the time series to cover all the selected data sets.
+
+00:16:45.462 --> 00:16:49.795
+I'm going to toggle that off for
+now and use this option to zoom back
+
+00:16:49.826 --> 00:16:55.020
+in to something like an hourly
+temporal resolution on the plot here.
+
+00:16:56.404 --> 00:17:00.625
+I'm going to bring up a few more
+data sets for illustrative purposes.
+
+00:17:00.649 --> 00:17:03.231
+So I have an example
+of monitoring data.
+
+00:17:03.394 --> 00:17:11.283
+I'm also going to bring up an example of two other data
+sets here. So first the NOAA HMS smoke plume polygons.
+
+00:17:11.503 --> 00:17:16.651
+There are two options here, the New Real Time product
+and the historical product, you can see the names here.
+
+00:17:16.880 --> 00:17:24.869
+I can click and drag to change the size of the
+sidebar, so you can see the full name, or if the name
+
+00:17:24.909 --> 00:17:30.757
+was was cut off, for example, I could hover over
+the name and the name will pop up in the menu there.
+
+00:17:31.836 --> 00:17:35.369
+But I'm going to select the
+historical smoke plume polygons,
+
+00:17:35.690 --> 00:17:38.504
+and you can see that those
+have popped up on the map.
+
+00:17:38.663 --> 00:17:43.616
+This is not numerical data in the same
+way as the monitoring data was. So this
+
+00:17:43.664 --> 00:17:48.125
+color scale here is a categorical color
+scale with three different shades of gray.
+
+00:17:48.399 --> 00:17:50.763
+If I click this button
+here, there's more
+
+00:17:50.787 --> 00:17:53.161
+information about what
+each shade represents.
+
+00:17:53.477 --> 00:17:57.417
+I have the similar options
+here to change the opacity of
+
+00:17:57.480 --> 00:18:01.918
+the layer and look at more
+information about the layer.
+
+00:18:02.640 --> 00:18:09.107
+I'm also going to bring up the TEMPO
+satellite data NO2 concentrations. Again,
+
+00:18:09.131 --> 00:18:14.106
+there are two options provided here, standard
+quality or fire applications quality.
+
+00:18:14.263 --> 00:18:17.914
+I'm going to show the
+standard quality right now.
+
+00:18:18.257 --> 00:18:22.771
+And again, there's a color scale
+has popped up on the data series,
+
+00:18:22.873 --> 00:18:26.504
+and you can see it's starting
+to populate in the viewer as well.
+
+00:18:27.149 --> 00:18:29.412
+For this particular
+data set there's an
+
+00:18:29.475 --> 00:18:31.950
+additional option here,
+this color palette button.
+
+00:18:32.015 --> 00:18:38.568
+If I click on this, it gives me some options to
+change the minimum and maximum of the color scale
+
+00:18:38.599 --> 00:18:45.418
+being used, and also to change the color palette
+being used or reverse the direction of the palette.
+
+00:18:45.629 --> 00:18:53.596
+For example, this palette goes from red to
+orange. If I give it a second, the visualization
+
+00:18:53.620 --> 00:19:00.231
+will update. I can press the reverse button
+to swap, so yellow represents lower values.
+
+00:19:03.176 --> 00:19:08.886
+Swap again and change,
+for example, the upper limit
+
+00:19:09.027 --> 00:19:14.458
+here to represent the
+data a little bit differently.
+
+00:19:15.694 --> 00:19:19.476
+And that will be propagated into
+the visualization when that updates.
+
+00:19:20.499 --> 00:19:27.367
+I'll change it again to a smaller
+value and allow that to update.
+
+00:19:27.697 --> 00:19:34.553
+So this gives some flexibility in
+selecting the color scales. I'm going to
+
+00:19:34.624 --> 00:19:39.418
+go back right now to the default color
+scale, just for illustrative purposes.
+
+00:19:41.004 --> 00:19:45.354
+Unfortunately, not all the layers
+have this color palette option enabled
+
+00:19:45.378 --> 00:19:49.309
+right now, but that's a feature that
+we hope to be added in in the future.
+
+00:19:50.591 --> 00:20:00.648
+Again, you can click and drag to reorder the layers. For example,
+I can bring the NO2 from the satellite up above the smoke
+
+00:20:00.672 --> 00:20:10.908
+polygons, or I could take my non-attainment areas and put that
+on the bottom so that that's hidden behind all the other layers.
+
+00:20:11.471 --> 00:20:15.345
+But you can use that click and
+drag function to adjust the visibility
+
+00:20:15.369 --> 00:20:18.676
+of the different layers, the
+order in which they're displayed.
+
+00:20:19.789 --> 00:20:23.700
+You can also see on the bottom
+here that these additional layers
+
+00:20:23.747 --> 00:20:27.551
+I've selected have now
+populated in this time series plot.
+
+00:20:28.815 --> 00:20:33.280
+Just to make things easier to see, I'm going
+to use these arrows at the upper left to
+
+00:20:33.304 --> 00:20:38.739
+collapse the layer selection menu so that we
+have more space for the rest of the information.
+
+00:20:39.190 --> 00:20:46.958
+But as I said, you can see the different layers have
+populated on this time series, and you can see how these are
+
+00:20:46.982 --> 00:20:54.064
+handled differently in the system. So, again, the AQS
+monitor data is hourly, represented by these hourly blocks.
+
+00:20:54.375 --> 00:20:58.268
+The TEMPO data is also hourly, but
+it's only available during the daytime,
+
+00:20:58.323 --> 00:21:02.653
+which is why you can see these
+gaps representing the nighttime hours.
+
+00:21:03.752 --> 00:21:07.233
+And the HMS smoke polygons
+are represented daily as well.
+
+00:21:07.281 --> 00:21:12.481
+You can see a gap here for the new
+day when the new day is represented.
+
+00:21:12.945 --> 00:21:17.711
+And again, hovering over each of these layers allows
+me to jump forward and backwards in time by the
+
+00:21:17.735 --> 00:21:24.475
+increment of that data set. So on the HMS layer, if I
+go back, it will jump me to the beginning of the day.
+
+00:21:25.155 --> 00:21:27.906
+If I go forward, it'll be the
+beginning of the next day.
+
+00:21:28.232 --> 00:21:34.782
+Let's go back again. And with the TEMPO data, what
+it will do is jump me between hourly scans. So
+
+00:21:34.908 --> 00:21:42.450
+it will reflect one particular scan forward, will
+bring me to the time of the next hourly scan.
+
+00:21:43.210 --> 00:21:48.012
+And if I click forward again, you
+can see it jumps over the nighttime
+
+00:21:48.036 --> 00:21:52.958
+gap to the next day where the
+first scan of the new day is available.
+
+00:21:53.547 --> 00:21:58.375
+So that's a way to control how
+you move through time differently
+
+00:21:58.485 --> 00:22:02.254
+depending on the temporal
+resolution of the different data sets.
+
+00:22:03.729 --> 00:22:06.708
+So that represents how
+to activate view different
+
+00:22:06.763 --> 00:22:09.395
+layers and to change
+some of the viewing options.
+
+00:22:09.612 --> 00:22:14.227
+One of the other options I'm going
+to showcase is the comparison tool.
+
+00:22:14.648 --> 00:22:23.487
+There are two ways that we can access this tool. There's a
+compare date button here, which I'm going to use now. If I bring
+
+00:22:23.526 --> 00:22:30.738
+up the menu again, and I go to a particular data set under
+these dots for more options, there's a compare layer button.
+
+00:22:30.999 --> 00:22:36.965
+Just to illustrate this, I'm going to use
+the compare date button. And I'm first going
+
+00:22:37.020 --> 00:22:41.692
+to collapse this time series menu just so
+we have more space on the screen to look at.
+
+00:22:42.340 --> 00:22:47.399
+If I click the compare date button, it
+brings up this date comparison menu.
+
+00:22:47.906 --> 00:22:53.148
+So this really allows us to compare
+information on two different days or times.
+
+00:22:53.508 --> 00:22:56.754
+So I'll choose, for example,
+my primary date as August 9.
+
+00:22:57.268 --> 00:23:00.313
+And if I click here, my
+second date, let's just
+
+00:23:00.337 --> 00:23:04.278
+say the same time but
+on August 10, the next day.
+
+00:23:04.897 --> 00:23:09.379
+So there's a side by side comparison
+with August 9 on the left, August
+
+00:23:09.403 --> 00:23:14.863
+10 on the right. I can use this
+button to swap them to either side.
+
+00:23:16.168 --> 00:23:22.157
+And then I can swipe back and forth to
+change the view between the two days.
+
+00:23:23.042 --> 00:23:30.075
+And I can use this option here to open a side by side comparison
+where it's the same view on both sides, but for the two different
+
+00:23:30.116 --> 00:23:42.654
+days. So if I were to pan, zoom, for one particular day, this
+will match the view on both sides of this divider in the middle.
+
+00:23:44.977 --> 00:23:51.965
+So that's the compare dates function, the other option is the compare
+layers function. If I switch to that, I have
+
+00:23:52.075 --> 00:24:00.975
+the option now to compare any two of the layers
+that I have selected in my layer list on the left.
+
+00:24:01.733 --> 00:24:09.429
+So let's say if I want to compare the smoke
+plumes to the NO2 column information.
+
+00:24:09.544 --> 00:24:16.116
+As you can see on one side we have the smoke plume product.
+On the other side we have the NO2 column product. And again
+
+00:24:16.172 --> 00:24:28.000
+you can use this to swap, or use this option to change between
+a swiping option or a side by side view of both data sets.
+
+00:24:29.688 --> 00:24:32.703
+I'll click this button
+to exit that function.
+
+00:24:34.116 --> 00:24:40.217
+At this point I'm going to illustrate the sharing
+functionality so I can use this button to copy a
+
+00:24:40.249 --> 00:24:47.629
+link to the current view. I can also use this button
+to export as an image or export as a document.
+
+00:24:48.408 --> 00:24:52.914
+And my downloads you'll
+see the two files I just exported.
+
+00:24:53.257 --> 00:24:54.258
+If I open them up.
+
+00:24:54.966 --> 00:24:57.750
+This is what the image
+looks like it's the current view
+
+00:24:57.876 --> 00:25:01.590
+with the color scales of the
+selected layers at the bottom.
+
+00:25:02.908 --> 00:25:11.203
+And the PDF is similar but embedded
+within a standard size document.
+
+00:25:12.351 --> 00:25:16.172
+Close out of that, close out of this.
+
+00:25:17.379 --> 00:25:25.327
+Bring back up the list, I'm going to deselect
+the layers, just to show you an example
+
+00:25:25.351 --> 00:25:30.794
+of the last type of data which is currently
+available which is the forecast information.
+
+00:25:31.101 --> 00:25:36.503
+So I'm going to turn on the bias corrected
+NO2 concentration forecast layer. You can see
+
+00:25:36.527 --> 00:25:41.981
+again the warning that there's no data available
+because I'm looking at historical date.
+
+00:25:42.410 --> 00:25:46.961
+If I click the Today button, this
+will jump me to the current day.
+
+00:25:47.449 --> 00:25:51.727
+And then you can see the air
+quality forecast being populated.
+
+00:25:52.005 --> 00:25:58.194
+So this is a view of the bias
+corrected NAQFC surface NO2,
+
+00:25:58.250 --> 00:26:02.352
+sorry surface ozone concentration,
+which is what I've selected.
+
+00:26:02.735 --> 00:26:05.629
+Now there's an additional
+option for these forecast data
+
+00:26:05.653 --> 00:26:09.770
+sets which is to select the
+model run with the menu here.
+
+00:26:10.205 --> 00:26:13.210
+You can see the last six
+model runs are available and
+
+00:26:13.234 --> 00:26:16.520
+by default, the latest
+model run has been selected.
+
+00:26:16.888 --> 00:26:22.801
+I can jump between these to select different
+instantiations of the forecast model.
+
+00:26:23.380 --> 00:26:27.543
+And you can see the forecast changing
+slightly based on the earlier instantiation.
+
+00:26:27.617 --> 00:26:33.399
+This number here also indicates
+how far ahead the current time that
+
+00:26:33.455 --> 00:26:37.364
+you're viewing is compared to
+when the forecast was initialized.
+
+00:26:37.572 --> 00:26:40.445
+So you can keep track
+of that as well with that.
+
+00:26:41.853 --> 00:26:45.378
+All right, so that was
+an overview of the basic
+
+00:26:45.480 --> 00:26:48.930
+usage and functionality
+of the AIR4US website.
+
+00:26:48.954 --> 00:26:52.843
+Again, this website is in a
+beta or prototype version.
+
+00:26:52.877 --> 00:26:53.990
+It's undergoing development.
+
+00:26:54.030 --> 00:26:57.089
+So you might see changes in
+the data sets which are available
+
+00:26:57.137 --> 00:27:00.562
+or some of the functionalities
+which are available in the tool.
+
+00:27:00.836 --> 00:27:04.405
+And also remember as you're
+going through this, we're very
+
+00:27:04.429 --> 00:27:08.207
+interested in hearing your
+feedback on ways to improve the tool
+
+00:27:08.444 --> 00:27:12.398
+and to expand its functionality and the
+data sets that are available in the future.
+
+00:27:12.529 --> 00:27:16.930
+So use the feedback form on the
+AIR4US website to provide that information.
+
+00:27:17.337 --> 00:27:20.086
+Thank you very much for
+your time and we hope you are
+
+00:27:20.118 --> 00:27:23.989
+able to make use of this
+tool in your air quality work.
