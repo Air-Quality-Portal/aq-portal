@@ -1,7 +1,14 @@
 import { Card } from "@teamimpact/veda-ui-blocks";
 import { notFound } from "next/navigation";
 import { BackToCatalogLink, ContentBlockRenderer, Section } from "@/app/components";
-import { getTutorialVideo } from "@/app/site-config/resources";
+import { getTutorialVideo, TUTORIAL_VIDEOS } from "@/app/site-config/resources";
+
+/* Prerender one page per configured video; any other slug is a 404. */
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return TUTORIAL_VIDEOS.map(({ slug }) => ({ slug }));
+}
 
 export default async function TutorialVideoPage(props: PageProps<"/resources/tutorials/[slug]">) {
   const { slug } = await props.params;
