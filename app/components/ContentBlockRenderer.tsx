@@ -1,4 +1,5 @@
 import { MediaAttribution } from "@teamimpact/veda-ui-blocks";
+import { withBasePath } from "@/app/_utilities/base-path.helpers";
 import { makeCardSimpleProps } from "@/app/_utilities/content.helpers";
 import {
   subscriptPollutantSymbols,
@@ -119,8 +120,24 @@ export const ContentBlockRenderer = ({
             <ContentHeading heading={block.heading} headingLevel={block.headingLevel} />
           )}
           {block.src ? (
-            <AppVideo src={block.src} controls className="width-full display-block">
-              <track kind="captions" />
+            <AppVideo
+              src={block.src}
+              controls
+              controlsList="nodownload"
+              preload="metadata"
+              className="width-full display-block"
+            >
+              {block.captionsSrc ? (
+                <track
+                  kind="captions"
+                  src={withBasePath(block.captionsSrc)}
+                  srcLang="en"
+                  label="English"
+                  default
+                />
+              ) : (
+                <track kind="captions" />
+              )}
             </AppVideo>
           ) : (
             <div className="width-full bg-base-lightest display-flex flex-align-center flex-justify-center height-card padding-x-4">

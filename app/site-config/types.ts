@@ -65,6 +65,8 @@ export type ContentBlock =
   | {
       type: "video";
       src: string;
+      /** Video WebVTT captions, served from this app (e.g. `/captions/x.vtt`). */
+      captionsSrc?: string;
       heading?: string;
       headingLevel?: "h2" | "h3" | "h4";
       caption?: string;
@@ -191,6 +193,18 @@ export type Tutorial = {
   href: string;
   duration?: string;
   level?: TutorialLevel;
+};
+
+/** A tutorial video with its own page at `/resources/tutorials/[slug]`. */
+export type TutorialVideo = Omit<Tutorial, "href"> & {
+  slug: string;
+  /** Video file URL; may be on another host. */
+  videoSrc: string;
+  /**
+   * English WebVTT captions in `public/`, e.g. `/captions/x.vtt`. Must be served
+   * by this app. Omit when a video has no captions yet.
+   */
+  captionsSrc?: string;
 };
 
 export type TutorialSection = {
