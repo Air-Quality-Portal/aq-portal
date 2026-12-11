@@ -1,0 +1,29 @@
+# Fails when a PR title is not a conventional commit.
+# This is important because PRs are squash-merged into develop
+# with the PR title as the commit subject, and semantic-release
+# reads those subjects to pick versions and write release notes.
+# See docs/decisions/0002-use-semantic-release.md.
+
+name: PR Title
+
+on:
+  pull_request:
+    branches:
+      - develop
+    types:
+      - opened
+      - edited
+      - reopened
+      - synchronize
+      - ready_for_review
+
+permissions:
+  pull-requests: read
+
+jobs:
+  conventional-title:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: amannn/action-semantic-pull-request@v6.1.4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
