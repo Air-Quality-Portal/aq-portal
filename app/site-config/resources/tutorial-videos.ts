@@ -3,12 +3,13 @@ import type { Tutorial, TutorialVideo } from "@/app/site-config/types";
 export const TUTORIAL_VIDEOS_ROUTE = "/resources/tutorials";
 
 /*
- * Each entry also populates its tutorial card on /resources (title,
+ * Each entry populates the video's tutorial card on /resources (title,
  * description, duration, level), via makeTutorialVideoCard.
  *
- * Videos are large, so they stay on CloudFront. Captions live in `public/`:
- * a <track> only loads from another host if that host sends CORS headers,
- * which CloudFront does not.
+ * Videos are large, so the actual files are stored in S3 and are served viaCloudFront.
+ * Captions are stored locally in `public/`:
+ * they are small in size, can be treated as code,
+ * and a <track> that loads captions from the same host does not need to handle CORS headers
  */
 export const TUTORIAL_VIDEOS: TutorialVideo[] = [
   {
