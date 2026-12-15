@@ -10,7 +10,6 @@ export function AppVideo({ src, poster, ...rest }: ComponentProps<"video">) {
   return (
     <video
       src={typeof src === "string" ? withBasePath(src) : src}
-      style={{ aspectRatio: "auto 16 / 9" }}
       poster={poster && withBasePath(poster)}
       {...rest}
     />

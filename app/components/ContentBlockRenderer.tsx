@@ -125,6 +125,7 @@ export const ContentBlockRenderer = ({
               controls
               controlsList="nodownload"
               preload="metadata"
+              style={{ aspectRatio: "auto 16 / 9" }}
               className="width-full display-block"
             >
               {block.captionsSrc ? (
