@@ -19,7 +19,7 @@ export const TUTORIAL_VIDEOS: TutorialVideo[] = [
     duration: "30 MIN",
     level: "beginner",
     videoSrc:
-      "https://d214pa5uibriie.cloudfront.net/AIR4US%20Getting%20Started%20Guide%202026-11-24.mp4",
+      "https://d214pa5uibriie.cloudfront.net/AIR4US%20Getting%20Started%20Guide%20-%20Recording%202026-12-08.mp4",
     captionsSrc: "/captions/getting-started-with-air4us.vtt",
   },
 ];
