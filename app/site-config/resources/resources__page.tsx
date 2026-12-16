@@ -1,5 +1,6 @@
 import { makeTaggedCardSection, makeTutorialCardSection } from "@/app/_utilities/content.helpers";
 import type { ContentBlock, WorkshopSection } from "@/app/site-config/types";
+import { makeTutorialVideoCard, TUTORIAL_VIDEOS } from "./tutorial-videos";
 
 export type ResourcesPageBody = {
   body: ContentBlock[];
@@ -24,16 +25,7 @@ export const RESOURCES_PAGE_BODY: ResourcesPageBody = {
         heading: "AIR4US Visualization Tool Tutorials",
         headingLevel: "h2",
         lead: "Self-paced tutorials covering key datasets, tools, and workflows available through the AIR4US Visualization Tool",
-        tutorials: [
-          {
-            title: "Getting Started with AIR4US",
-            description:
-              "An introductory video guide to the AIR4US user interface and basic functions.",
-            href: "https://d214pa5uibriie.cloudfront.net/AIR4US+Getting+Started+Guide.mp4",
-            duration: "30 MIN",
-            level: "beginner",
-          },
-        ],
+        tutorials: TUTORIAL_VIDEOS.map(makeTutorialVideoCard),
       }),
     },
     {
