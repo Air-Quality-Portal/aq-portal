@@ -23,11 +23,6 @@
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
-  "pnpm": {
-    "overrides": {
-      "postcss@<8.5.10": ">=8.5.10"
-    }
-  },
   "devDependencies": {
     "@biomejs/biome": "^2.4.15",
     "@types/node": "^20.19.37",
@@ -37,6 +32,6 @@
     "lefthook": "^2.1.6",
     "semantic-release": "25.0.9",
     "typescript": "5.9.3",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   }
 }
